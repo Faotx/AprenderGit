@@ -2,8 +2,7 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Atv1</title>
 </head>
 
@@ -14,6 +13,7 @@
         <label for="Email">Email:</label>
         <input type="email" name="Email"><br><br>
         <input type="text" name="2">
+        <input type="submit" name="s">
     </form>
 </body>
 
